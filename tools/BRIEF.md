@@ -78,3 +78,8 @@ All scheduled tasks were deleted on Mats's request. No Content Rewards for now (
 4. TikTok: rows in schedule.csv / schedule_acc2.csv / schedule_cn.csv, then Mats double-clicks tools/uploader/schedule_all.command → scheduled inside TikTok. YouTube: yt1/yt/yt_cn rows, same command uploads with `--ahead` → scheduled inside YouTube (date + time are set and verified; the 27 Nov bug was Studio defaulting the date to tomorrow).
 5. Instagram (SpottedGTA6 17841452823419263, StreamSnipes 17841476477573985; ClipNation has none): repo ig_schedule.csv / ig2_schedule.csv rows + a send_later reminder at HH:01 that posts via Windsor create_video_post.
 6. Mac CSV edits only between :00 and :35.
+
+## YouTube via Windsor (from 1 Dec 2026) — replaces the Mac/Chrome YouTube uploader
+Windsor connector `youtube`, action `upload_video` (video_url = raw GitHub mp4 ≤100 MB, title ≤100, description, made_for_kids=false, privacy_status private + publish_at ISO8601 with timezone to schedule).
+Accounts: 106201 = Clipson Mandela (matsclipsnr1), 143492 = Steven Clipberg (matsclipsnr2), 143496 = Gordon Clipsay / ClipNation (matsclipsnr3).
+TikTok stays on the Mac uploader (or Buffer later). Instagram via Windsor create_video_post.

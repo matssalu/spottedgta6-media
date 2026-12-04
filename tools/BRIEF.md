@@ -83,3 +83,7 @@ All scheduled tasks were deleted on Mats's request. No Content Rewards for now (
 Windsor connector `youtube`, action `upload_video` (video_url = raw GitHub mp4 ≤100 MB, title ≤100, description, made_for_kids=false, privacy_status private + publish_at ISO8601 with timezone to schedule).
 Accounts: 106201 = Clipson Mandela (matsclipsnr1), 143492 = Steven Clipberg (matsclipsnr2), 143496 = Gordon Clipsay / ClipNation (matsclipsnr3).
 TikTok stays on the Mac uploader (or Buffer later). Instagram via Windsor create_video_post.
+
+
+## 4 Dec 2026: Instagram PAUSED
+Mats: continue with TikTok + YouTube only. SpottedGTA6 got 'may not be original' account-level flag (no recommendations to non-followers). Do NOT post to Instagram (ig_schedule/ig2_schedule) or create IG reminders until Mats says otherwise. Split new batches over 3 TikTok + 3 YouTube accounts only.
